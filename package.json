@@ -47,7 +47,7 @@
     "automation",
     "cli"
   ],
-  "author": "Theo Lasha <contact@indiegoweb.com>",
+  "author": "whybothercoding <contact@indiegoweb.com>",
   "license": "MIT",
   "dependencies": {
     "@notionhq/client": "^2.2.15",
