@@ -47,7 +47,7 @@
     "automation",
     "cli"
   ],
-  "author": "whybothercoding <contact@indiegoweb.com>",
+  "author": "whybothercoding <theo.dev@mailbox.org>",
   "license": "MIT",
   "dependencies": {
     "@notionhq/client": "^2.2.15",
